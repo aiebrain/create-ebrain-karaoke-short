@@ -1,0 +1,5 @@
+interface:
+  display_name: "Title-first Karaoke Shorts"
+  short_description: "숏츠·전용 썸네일·관련 영상 인계 패키지를 제작합니다"
+  default_prompt: "Use $create-ebrain-karaoke-short to turn my source clip into a title-first karaoke Short and prepare its title, portrait thumbnail, and related-long-form Studio handoff."
+
